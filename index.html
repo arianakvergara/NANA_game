@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Nana's Treat Trail</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="game-shell" aria-label="Nana's Treat Trail game">
+      <section class="playfield" aria-label="Game area">
+        <canvas id="game" width="960" height="640"></canvas>
+        <div class="start-overlay" id="startOverlay">
+          <div class="brand-logo">
+            <div class="crest" aria-hidden="true">
+              <span class="crest-shine"></span>
+              <span class="nana-eye nana-eye-left"></span>
+              <span class="nana-eye nana-eye-right"></span>
+              <span class="treat-dot treat-dot-one"></span>
+              <span class="treat-dot treat-dot-two"></span>
+              <span class="treat-dot treat-dot-three"></span>
+            </div>
+            <h1>
+              <span>Nana's</span>
+              <strong>Treat Trail</strong>
+            </h1>
+          </div>
+          <p>For Nana, the best girl on every path.</p>
+          <button id="startButton" class="primary-button" type="button">Play</button>
+        </div>
+      </section>
+
+      <aside class="side-panel" aria-label="Game stats">
+        <div>
+          <p class="eyebrow">For Nana</p>
+          <h2>Treat Trail</h2>
+        </div>
+
+        <div class="stats-grid" aria-live="polite">
+          <div class="stat">
+            <span class="stat-label">Treats</span>
+            <strong id="scoreValue">0</strong>
+          </div>
+          <div class="stat">
+            <span class="stat-label">Love</span>
+            <strong id="loveValue">3</strong>
+          </div>
+          <div class="stat">
+            <span class="stat-label">Best</span>
+            <strong id="bestValue">0</strong>
+          </div>
+          <div class="stat">
+            <span class="stat-label">Time</span>
+            <strong id="timeValue">60</strong>
+          </div>
+        </div>
+
+        <div class="message-box" id="messageBox">Ready for Nana.</div>
+
+        <div class="button-row">
+          <button id="fireButton" class="icon-button fire-button" type="button" aria-label="Breathe fire">
+            <span aria-hidden="true"></span>
+          </button>
+          <button id="pauseButton" class="icon-button" type="button" aria-label="Pause">||</button>
+          <button id="resetButton" class="icon-button" type="button" aria-label="Reset">↺</button>
+        </div>
+      </aside>
+    </main>
+
+    <script src="game.js"></script>
+  </body>
+</html>
